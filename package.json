@@ -17,6 +17,7 @@
     "@types/react-redux": "^7.1.18",
     "@types/uuid": "^8.3.1",
     "gitmoji-cli": "^4.1.0",
+    "node-fetch": "^3.3.2",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "react-redux": "^7.2.4",
@@ -25,8 +26,8 @@
     "uuid": "^8.3.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "lint": "npx eslint src/**/*.ts[x]",
